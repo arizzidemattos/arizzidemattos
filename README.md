@@ -11,12 +11,12 @@ Atualmente, estou participando de um projeto em parceria com a **GoodWe** junto 
 Além disso, trabalho na empresa da minha família, atuando com **tacógrafos e sistemas**, onde desenvolvo habilidades importantes como responsabilidade, organização, atendimento e visão prática de negócio.
 
 <p align="left">
-    <a href="https://www.linkedin.com/in/alexandre-rizzi-28283834a/">
-        <img 
-            alt="LinkedIn" 
-            title="Meu LinkedIn" 
-            src="https://custom-icon-badges.demolab.com/badge/LinkedIn-Perfil-blue?style=for-the-badge&logo=linkedin&logoColor=white"
-        />
+   <a href="https://www.linkedin.com/in/alexandre-rizzi-28283834a/" target="_blank">
+    <img 
+        src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" 
+        alt="LinkedIn"
+        title="Meu LinkedIn"
+    />
     </a>
     <a href="https://github.com/arizzidemattos?tab=repositories&sort=stargazers">
         <img 
@@ -88,4 +88,6 @@ Além disso, trabalho na empresa da minha família, atuando com **tacógrafos e 
          
 <br/>
 <br/>
+
+
 
