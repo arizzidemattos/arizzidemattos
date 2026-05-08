@@ -8,7 +8,7 @@ Estou constantemente aprendendo e evoluindo nas tecnologias que fazem parte do m
 
 Atualmente, estou participando de um projeto em parceria com a **GoodWe** junto com a **FIAP**, o que está sendo uma ótima oportunidade para aplicar meus conhecimentos em um contexto real.
 
-Além disso, trabalho na empresa da minha família, atuando com **tacógrafos e sistemas**, onde desenvolvo habilidades importantes como responsabilidade, organização, atendimento e visão prática de negócio.
+Além disso, trabalho na empresa Medix, atuando com **tacógrafos e sistemas**, onde desenvolvo habilidades importantes como responsabilidade, organização, atendimento e visão prática de negócio.
 
 <p align="left">
    <a href="https://www.linkedin.com/in/alexandre-rizzi-28283834a/" target="_blank">
